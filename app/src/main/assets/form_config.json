@@ -1,0 +1,6 @@
+{
+  "fields": [
+    { "type": "text", "label": "Full Name" },
+    { "type": "checkbox", "label": "I agree to the terms" }
+  ]
+}

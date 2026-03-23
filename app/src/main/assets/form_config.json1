@@ -1,0 +1,19 @@
+{
+  "formTitle": "User Registration",
+  "fields": [
+    {
+      "type": "text",
+      "label": "Full Name",
+      "hint": "Enter your name"
+    },
+    {
+      "type": "dropdown",
+      "label": "Department",
+      "options": ["Engineering", "HR", "Sales"]
+    },
+    {
+      "type": "checkbox",
+      "label": "Agree to Terms"
+    }
+  ]
+}
